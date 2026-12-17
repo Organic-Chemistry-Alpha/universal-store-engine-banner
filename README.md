@@ -27,23 +27,30 @@ https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
   <a href="https://github.com/user-attachments/assets/7bf79034-387e-486b-a8ec-1d1ca386b05a"><img src="./oca-universal-store-engine-pl.webp" width="1152" alt="Uniwersalny silnik sklepu — sześć witryn WooCommerce. Otwórz polski film MP4."></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/raw/refs/heads/main/studio.mp4"><img src="./studio.webp" width="1152" alt="OCA Banner Studio — wybór wzoru, edycja i publikacja. Kliknij, aby otworzyć cały film."></a>
-</p>
+https://github.com/user-attachments/assets/6ccd09b2-e7a2-4bbc-a176-a2e2ffea3d00
 
-**[▶ Universal Store Engine Banner · pełny film, 31 s · Full HD 60 kl./s · napisy PL](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/raw/refs/heads/main/studio.mp4)**
+**[▶ Universal Store Engine Banner · pełny film, 31 s · Full HD 60 kl./s · napisy PL](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/releases/download/v1.0.0/studio.mp4)**
 
 # Universal Store Engine Banner
 
-**[Pobierz wtyczkę WordPress · ZIP](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/raw/refs/heads/main/universal-store-engine-banner.zip)** · **[Pobierz samodzielny edytor HTML](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/raw/refs/heads/main/OCA-Banner-Studio.html)** · [Wycena](WYCENA.md) · [Sumy kontrolne](SHA256SUMS.txt)
+**[Pobierz wtyczkę WordPress · ZIP](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/releases/download/v1.0.0/universal-store-engine-banner.zip)** · **[Pobierz samodzielny edytor HTML](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/releases/download/v1.0.0/OCA-Banner-Studio.html)** · [Wycena](WYCENA.md) · [Sumy kontrolne](SHA256SUMS.txt)
 
 **Wersja 1.0.0 · 0 €** Wybierz jeden z 18 banerów, zmień nazwę firmy i dopasuj animację. Możesz również rozpocząć od pustego płótna. Wszystkie wzory korzystają z jednego silnika Canvas 2D i są dostępne po instalacji jednej wtyczki. Edytor działa po polsku.
+
+<details>
+<summary>Zapętlony skrót prezentacji</summary>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/6ccd09b2-e7a2-4bbc-a176-a2e2ffea3d00"><img src="./studio.webp" width="1152" alt="OCA Banner Studio — wybór wzoru, edycja i publikacja. Kliknij, aby otworzyć cały film."></a>
+</p>
+
+</details>
 
 ![Wszystkie wzory, od mody luksusowej po artykuły dziecięce](gallery.webp)
 
 ## Pierwsze uruchomienie
 
-1. W WordPressie otwórz **Wtyczki → Dodaj wtyczkę → Wyślij wtyczkę na serwer**. Wybierz [universal-store-engine-banner.zip](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/raw/refs/heads/main/universal-store-engine-banner.zip), zainstaluj i włącz. Archiwum całego repozytorium zawiera również multimedia i źródła do budowania projektu.
+1. W WordPressie otwórz **Wtyczki → Dodaj wtyczkę → Wyślij wtyczkę na serwer**. Wybierz [universal-store-engine-banner.zip](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/releases/download/v1.0.0/universal-store-engine-banner.zip), zainstaluj i włącz. Archiwum całego repozytorium zawiera również multimedia i źródła do budowania projektu.
 2. Przejdź do **Ustawienia → OCA Banner**. Wskaż branżę lub pozostaw **Automatycznie z OCA Store Engine**. W tym trybie wtyczka odczytuje aktywny profil [silnika OCA](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine). Jeśli go nie rozpozna, pokaże wzór mody luksusowej.
 3. Zaznacz **Katalog OCA** albo **Sklep WooCommerce** i zapisz ustawienia. Po samej aktywacji oba miejsca są wyłączone. Aby samodzielnie ustalić pozycję banera, wstaw blok **Krótki kod** z treścią `[oca_banner]`. Wyłącz automatyczne umieszczenie na tej samej stronie, żeby uniknąć powtórzenia.
 4. Własny projekt przygotuj w Studiu i kliknij **Zapisz w WP**. Przycisk zastępuje jeden zapisany projekt i wybiera go dla sklepu. Wcześniejszą wersję możesz pobrać jako plik JSON. Ustawienia miejsca wyświetlania zapisujesz oddzielnie.

@@ -27,24 +27,43 @@ https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
   <a href="https://github.com/user-attachments/assets/7bf79034-387e-486b-a8ec-1d1ca386b05a"><img src="./oca-universal-store-engine-pl.webp" width="1152" alt="Uniwersalny silnik sklepu — sześć witryn WooCommerce. Otwórz polski film MP4."></a>
 </p>
 
+## Filmy
+
+### English · OCA Banner Studio
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/f7ca1dc8-98b5-4e9d-855a-a51eb2eb6698"><img src="./studio-en.webp" width="1152" alt="Play the English film. Choose a banner from 18 templates, edit its layers, build a new design and publish it in WooCommerce."></a>
+</p>
+
+[▶ Play in English](https://github.com/user-attachments/assets/f7ca1dc8-98b5-4e9d-855a-a51eb2eb6698) · [Download MP4 · 1080p60 · 31 s](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/releases/download/v1.0.0/studio-en.mp4)
+
+<details>
+<summary>Open the video player in this README</summary>
+
+https://github.com/user-attachments/assets/f7ca1dc8-98b5-4e9d-855a-a51eb2eb6698
+
+</details>
+
+### Polski · OCA Banner Studio
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/6ccd09b2-e7a2-4bbc-a176-a2e2ffea3d00"><img src="./studio-pl.webp" width="1152" alt="Odtwórz polski film. Wybierz jeden z 18 wzorów, edytuj warstwy, stwórz własny baner i opublikuj go w WooCommerce."></a>
+</p>
+
+[▶ Odtwórz po polsku](https://github.com/user-attachments/assets/6ccd09b2-e7a2-4bbc-a176-a2e2ffea3d00) · [Pobierz MP4 · 1080p60 · 31 s](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/releases/download/v1.0.0/studio.mp4)
+
+<details>
+<summary>Otwórz odtwarzacz w README</summary>
+
 https://github.com/user-attachments/assets/6ccd09b2-e7a2-4bbc-a176-a2e2ffea3d00
 
-**[▶ Universal Store Engine Banner · pełny film, 31 s · Full HD 60 kl./s · napisy PL](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/releases/download/v1.0.0/studio.mp4)**
+</details>
 
 # Universal Store Engine Banner
 
 **[Pobierz wtyczkę WordPress · ZIP](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/releases/download/v1.0.0/universal-store-engine-banner.zip)** · **[Pobierz samodzielny edytor HTML](https://github.com/Organic-Chemistry-Alpha/universal-store-engine-banner/releases/download/v1.0.0/OCA-Banner-Studio.html)** · [Wycena](WYCENA.md) · [Sumy kontrolne](SHA256SUMS.txt)
 
 **Wersja 1.0.0 · 0 €** Wybierz jeden z 18 banerów, zmień nazwę firmy i dopasuj animację. Możesz również rozpocząć od pustego płótna. Wszystkie wzory korzystają z jednego silnika Canvas 2D i są dostępne po instalacji jednej wtyczki. Edytor działa po polsku.
-
-<details>
-<summary>Zapętlony skrót prezentacji</summary>
-
-<p align="center">
-  <a href="https://github.com/user-attachments/assets/6ccd09b2-e7a2-4bbc-a176-a2e2ffea3d00"><img src="./studio.webp" width="1152" alt="OCA Banner Studio — wybór wzoru, edycja i publikacja. Kliknij, aby otworzyć cały film."></a>
-</p>
-
-</details>
 
 ![Wszystkie wzory, od mody luksusowej po artykuły dziecięce](gallery.webp)
 

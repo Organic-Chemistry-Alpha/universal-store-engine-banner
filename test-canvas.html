@@ -1,0 +1,43 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><title>Kontrola Canvas • OCA</title>
+<style>body{background:#121314;color:#fff4d8;font:16px/1.5 system-ui;margin:2em}canvas{width:min(100%,1280px);display:block}button{padding:10px}</style>
+<h1>Kontrola działania i płynności</h1>
+<p>Pomiar zajmuje około minuty. Zostaw kartę na pierwszym planie. Wynik zależy od urządzenia, gęstości pikseli i obciążenia komputera. Licznik obejmuje wywołania rysowania w czasie rzeczywistym.</p>
+<button id="go">Uruchom test 18 wzorów i atomu</button>
+<canvas width="1600" height="600"></canvas><pre id="result"></pre>
+<script src="motifs.js"></script>
+<script src="engine.js"></script>
+<script>
+const B=OCABanner, cv=document.querySelector('canvas'),result=document.querySelector('#result');
+function check(x,name){if(!x)throw Error('Błąd · '+name)}
+async function measure(id){
+ const design=B.normalize(B.preset(id));
+ check(design.profile===id,id);
+ B.render(cv,design,0);
+ const start=cv.toDataURL('image/jpeg',.65);
+ B.render(cv,design,2.4);
+ check(cv.toDataURL('image/jpeg',.65)!==start,'ruch '+id);
+ check(B.hit(cv,design,22.3,50,1)===0,'wybór motywu '+id);
+ return new Promise(resolve=>{
+  let samples=0;let start=0;
+  const controller=B.mount(cv,design,{paused:false,onFrame:()=>{
+   const now=performance.now();
+   if(!start)start=now+350;
+   if(now>=start)samples++;
+   if(now-start>=2400){controller.destroy();resolve([id,cv.width+'×'+cv.height,((samples-1)*1000/(now-start)).toFixed(1)])}
+  }});
+ });
+}
+go.onclick=async()=>{
+ go.disabled=true; result.textContent='';
+ try{
+  check(B.profiles.length===18,'liczba profili');
+  check(new Set(B.profiles.map(p=>p.motif)).size===18,'unikalne ilustracje');
+  check(B.preset('custom').layers.length===0,'puste płótno');
+  check(!B.normalize({...B.preset('oca'),link:'javascript:alert(1)'}).link,'filtr URL');
+  for(const id of [...B.profiles.map(p=>p.id),'oca']){
+   const line=await measure(id);result.textContent+=line.join('  ·  ')+' kl./s\n';
+  }
+  result.textContent+='OK';document.title='OK';
+ }catch(err){result.textContent+=err.message;document.title='Error'}finally{go.disabled=false}
+};
+</script></html>

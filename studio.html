@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>OCA · Banner Studio</title>
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg width="37" height="37" viewBox="0 0 42 42" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <g transform="translate(21 21) rotate(37)"><ellipse rx="9" ry="20"/><ellipse rx="9" ry="20" transform="rotate(60)"/><ellipse rx="9" ry="20" transform="rotate(-60)"/><circle r="3" fill="currentColor" stroke="none"/></g>
+    </svg>
+    <div><small>OCA</small>Banner Studio</div>
+  </div>
+  <div class="actions">
+    <button id="undo" data-icon="undo" title="Cofnij (Ctrl + Z)" aria-label="Cofnij"></button>
+    <button id="redo" data-icon="redo" title="Ponów (Ctrl + Shift + Z)" aria-label="Ponów"></button>
+  </div>
+  <span class="space"></span>
+  <button id="new" aria-label="Utwórz pusty baner" data-icon="plus" title="Utwórz pusty baner"><span>Od zera</span></button>
+  <button id="file" aria-label="Pliki i zapisy lokalne" data-icon="folder" title="Pliki i zapisy lokalne"><span>Projekt</span></button>
+  <button id="export" aria-label="Eksportuj" data-icon="download" class="primary" title="Eksportuj"><span>Eksportuj</span></button>
+  <button id="wp" data-icon="save" class="primary" hidden>Zapisz w WP</button>
+</header>
+<main data-pane="editor">
+  <nav id="mobile" aria-label="Panele">
+    <button data-panel="gallery" data-icon="shape">Wzory</button>
+    <button data-panel="editor" data-icon="design" class="active">Edycja</button>
+    <button data-panel="layers" data-icon="layer">Warstwy</button>
+  </nav>
+  <aside class="library">
+    <h2>Wzory branżowe <span class="count" id="amount"></span></h2>
+    <label class="search" data-icon="search"><input id="filter" type="search" placeholder="Szukaj branży" aria-label="Szukaj branży"></label>
+    <div id="gallery"></div>
+  </aside>
+  <section class="workspace" aria-label="Obszar roboczy">
+    <div id="add" role="group" aria-label="Dodaj warstwę">
+      <button data-icon="text" data-add="text">Tekst</button>
+      <button data-icon="motif" data-add="motif">Symbol</button>
+      <button data-icon="image" data-add="image">Obraz</button>
+      <button data-icon="shape" data-add="shape">Kształt</button>
+      <button data-icon="button" data-add="button">Przycisk</button>
+    </div>
+    <div class="board">
+      <div class="status">
+        <b id="name"></b><span id="dimensions"></span>
+        <span class="space"></span>
+        <span class="live" id="fps"></span>
+        <button id="enlarge" data-icon="expand" title="Pełny ekran" aria-label="Pełny ekran"></button>
+      </div>
+      <div id="area">
+        <canvas id="scene" tabindex="0" aria-label="Podgląd. Kliknij i przeciągnij warstwę lub użyj strzałek."></canvas>
+      </div>
+      <div class="transport">
+        <button id="restart" data-icon="restart" title="Wróć do początku" aria-label="Wróć do początku"></button>
+        <button id="play" title="Pauza lub odtwarzanie" aria-label="Pauza lub odtwarzanie"></button>
+        <output id="time" aria-live="off"></output>
+        <input id="timeline" type="range" min="0" max="12" value="0" step=".01" aria-label="Pozycja w animacji">
+        <span>12 s</span>
+      </div>
+    </div>
+    <section class="stack">
+      <h2>Warstwy <span class="count" id="length"></span><span class="space"></span>
+        <button id="up" data-icon="up" title="Przenieś do przodu" aria-label="Przenieś do przodu"></button>
+        <button id="down" data-icon="down" title="Przenieś do tyłu" aria-label="Przenieś do tyłu"></button>
+        <button id="copy" data-icon="copy" title="Duplikuj (Ctrl + D)" aria-label="Duplikuj"></button>
+        <button id="remove" data-icon="remove" title="Usuń warstwę (Delete)" aria-label="Usuń warstwę"></button>
+      </h2>
+      <div id="layers"></div>
+    </section>
+  </section>
+  <aside class="inspector">
+    <div id="tabs">
+      <button data-tab="design" data-icon="design">Scena</button>
+      <button data-tab="layer" data-icon="layer">Warstwa</button>
+      <button data-tab="motion" data-icon="motion">Ruch</button>
+    </div>
+    <form id="controls" autocomplete="off"></form>
+  </aside>
+</main>
+<dialog id="dialog" aria-labelledby="heading">
+  <h2><span id="heading"></span><span class="space"></span><button id="close" data-icon="close" title="Zamknij" aria-label="Zamknij"></button></h2>
+  <div id="menu"></div>
+</dialog>
+<input type="file" accept=".json,application/json" id="json" hidden>
+<input type="file" accept="image/png,image/jpeg,image/webp" id="photo" hidden>
+<div id="toast" role="status" hidden></div>
+<noscript>Studio wymaga włączonego JavaScript.</noscript>
+<script src="motifs.js"></script>
+<script src="engine.js"></script>
+<script src="studio.js"></script>
+</body>
+</html>
